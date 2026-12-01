@@ -165,7 +165,7 @@ export const cards = {
     glory: null,
     rule: "Play this immediately after you pick a melee weapon as part of an Attack. That weapon has **Grievous** for that Attack.",
     scoreType: "-",
-    status: "V--_V-_V",
+    status: "V-Y_V-_V",
     rotated: false,
   },
   BL15: {
@@ -1854,7 +1854,7 @@ export const cards = {
     glory: 1,
     rule: "While this fighter is the target of an Attack, the attacker cannot use Weapon abilities.",
     scoreType: "-",
-    status: "V-Y_V-_V",
+    status: "NY-_N-_V",
     rotated: false,
   },
   RF25: {
@@ -1914,7 +1914,7 @@ export const cards = {
     glory: null,
     rule: "This fighter has +2 Move while using the Charge ability.",
     scoreType: "-",
-    status: "V--_V-_V",
+    status: "V-Y_V-_V",
     rotated: false,
   },
   RF30: {
@@ -3455,7 +3455,7 @@ export const cards = {
     glory: 2,
     rule: "This fighter's melee weapons (excluding Upgrades) have the **Lethal** Weapon ability. After this fighter make a successful Attack with **Lethal**, discard this card. \\n **Lethal:** That fighter's weapon has +2 Damage for that Attack, to a maximum of 4.",
     scoreType: "-",
-    status: "V--_V-_V",
+    status: "V-Y_V-_V",
     rotated: false,
   },
   RG29: {
@@ -4180,7 +4180,7 @@ export const cards = {
     glory: 2,
     rule: "**Melee Attack action** \\n [:Hex: 1 - :atFury: 3 - :boom: 2] \\n This weapon has **Grievous** while this fighter is united.",
     scoreType: "-",
-    status: "V--_V-_V",
+    status: "V-Y_V-_V",
     rotated: false,
   },
   DY25: {
@@ -4569,7 +4569,7 @@ export const cards = {
     glory: 2,
     rule: "This fighter's Range 1 weapons have +2 Range while they are **covetous**. While the target of this fighter's Attack is 3 or more hexes from this fighter, this fighter's Range 1 melee weapons have a maximum Damage characteristic of 2. Immediately after this fighter makes a successful Attack if the target was 3 or more hexes from this fighter, discard this card.",
     scoreType: "-",
-    status: "V--_V-_V",
+    status: "V-Y_V-_V",
     rotated: false,
   },
   NP25: {
